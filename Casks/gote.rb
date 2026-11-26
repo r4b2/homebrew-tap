@@ -1,18 +1,18 @@
 cask "gote" do
-  version "1.7.0"
+  version "1.7.1"
   
   on_intel do
     url "https://github.com/yggdrion/gote/releases/download/v#{version}/gote-macos-amd64.app.zip"
-    sha256 "3fbdeb0b5ac25f5346843900dfac16a0c4c8a91f7112037cdd594c92f4a4fae6"
+    sha256 "d50b9da5d4314645476513a2a89876e9b9463fdcf17b1916f53154ffdab40a32"
   end
   
   on_arm do
     url "https://github.com/yggdrion/gote/releases/download/v#{version}/gote-macos-arm64.app.zip"
-    sha256 "bfd2a7fcb350ec703709c66e76684162291fa9b22c6cc1cdcaa7679bd0d17ae8"
+    sha256 "6711c2da52f1a72c1757eea925660979a38b2e8cbbb7998b14d8a21d927f070a"
   end
   
   name "Gote"
-  desc "Secure note-taking application built with Wails"
+  desc "Secure note-taking application built with Tauri"
   homepage "https://github.com/yggdrion/gote"
 
   livecheck do
