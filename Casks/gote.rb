@@ -1,14 +1,14 @@
 cask "gote" do
-  version "1.8.1"
+  version "1.9.0"
   
   on_intel do
     url "https://github.com/yggdrion/gote/releases/download/v#{version}/gote-macos-amd64.app.zip"
-    sha256 "843aa328b0bd65550adb0b0d504143ef862baca78d8413a31db35efd9c7a0a4a"
+    sha256 "4789daf254e56e8f39fd83f9f9793f1efdeadbe087a69da1e8240e78185cf287"
   end
   
   on_arm do
     url "https://github.com/yggdrion/gote/releases/download/v#{version}/gote-macos-arm64.app.zip"
-    sha256 "e2d3435695e751224c501e532a647b7e2192bfcf3f23c6bf3e8ecfbeebd4beb8"
+    sha256 "f9b47e77f4f8b56eaf42f5d5be7df8dbe6555029f1725c85e70f25fe0805f22f"
   end
   
   name "Gote"
