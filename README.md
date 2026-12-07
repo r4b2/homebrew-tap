@@ -1,6 +1,6 @@
-# Homebrew Tap for yggdrion
+# Homebrew Tap for r4b2
 
-This is a [Homebrew](https://brew.sh) tap containing casks for applications developed by yggdrion.
+This is a [Homebrew](https://brew.sh) tap containing casks for applications developed by r4b2.
 
 ## Installation
 
@@ -8,7 +8,7 @@ To add this tap and install applications:
 
 ```bash
 # Add the tap
-brew tap yggdrion/tap
+brew tap r4b2/tap
 
 # Install Gote
 brew install --cask gote
@@ -23,14 +23,14 @@ brew install --cask gotree
 A secure note-taking application built with Wails.
 
 - **Description**: Password-protected encrypted note storage with real-time Markdown preview
-- **Homepage**: https://github.com/yggdrion/gote
+- **Homepage**: https://github.com/r4b2/gote
 - **Installation**: `brew install --cask gote`
 
 ### gotree
 A k9s-style TUI for many git repos and their worktrees.
 
 - **Description**: Terminal UI to browse and manage multiple git repositories and their worktrees
-- **Homepage**: https://github.com/yggdrion/gotree
+- **Homepage**: https://github.com/r4b2/gotree
 - **Platforms**: macOS and Linux (arm64, amd64)
 - **Installation**: `brew install --cask gotree`
 

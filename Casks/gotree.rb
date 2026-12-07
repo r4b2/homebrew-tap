@@ -5,27 +5,27 @@ cask "gotree" do
   on_macos do
     on_arm do
       sha256 "1d27a849e20d0d5820a8ff35f194064effd2725453e6c088d96383c9c90d3747"
-      url "https://github.com/yggdrion/gotree/releases/download/v#{version}/gotree_#{version}_darwin_arm64.tar.gz"
+      url "https://github.com/r4b2/gotree/releases/download/v#{version}/gotree_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
       sha256 "1959e5ea1b8b4e89630c56e3dd6b06d6e1af7bca9296f4a525316fdc9e6d700a"
-      url "https://github.com/yggdrion/gotree/releases/download/v#{version}/gotree_#{version}_darwin_amd64.tar.gz"
+      url "https://github.com/r4b2/gotree/releases/download/v#{version}/gotree_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
       sha256 "1e7a3fd313946f6cc46ed6fc60c7fffdff693c9a7de3b2b8ca726d8325fe6699"
-      url "https://github.com/yggdrion/gotree/releases/download/v#{version}/gotree_#{version}_linux_arm64.tar.gz"
+      url "https://github.com/r4b2/gotree/releases/download/v#{version}/gotree_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
       sha256 "547fbd73afbc23d4f430f79ba8d273f1fb213e40bfcec0c6253f3edffdf5d66e"
-      url "https://github.com/yggdrion/gotree/releases/download/v#{version}/gotree_#{version}_linux_amd64.tar.gz"
+      url "https://github.com/r4b2/gotree/releases/download/v#{version}/gotree_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "gotree"
   desc "k9s-style TUI for many git repos and their worktrees"
-  homepage "https://github.com/yggdrion/gotree"
+  homepage "https://github.com/r4b2/gotree"
 
   livecheck do
     skip "Auto-generated on release."
