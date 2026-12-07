@@ -2,6 +2,21 @@
 
 This is a [Homebrew](https://brew.sh) tap containing casks for applications developed by r4b2.
 
+> [!WARNING]
+> **This tap moved from `yggdrion/tap` to `r4b2/tap`.** If you installed Gote or gotree from `yggdrion/tap`, switch your Mac over once. The old tap still works for now, but only through a GitHub redirect.
+>
+> ```bash
+> # 1. Remove the casks you installed from the old tap (only the ones you have)
+> brew uninstall --cask yggdrion/tap/gote yggdrion/tap/gotree
+> # 2. Swap the tap
+> brew untap yggdrion/tap
+> brew tap r4b2/tap
+> # 3. Install them again from the new tap
+> brew install --cask r4b2/tap/gote r4b2/tap/gotree
+> ```
+>
+> `brew uninstall` without `--zap` only removes the app and binary. Your Gote notes and settings stay where they are.
+
 ## Installation
 
 To add this tap and install applications:
